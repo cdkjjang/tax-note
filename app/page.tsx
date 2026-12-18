@@ -33,6 +33,12 @@ const TOOLS = [
     desc: "관계별 증여재산공제와 세율로 납부세액을 바로",
     badge: "증여세",
   },
+  {
+    href: "/calc/eitc",
+    title: "근로장려금 계산기",
+    desc: "단독·홑벌이·맞벌이 가구별 소득과 재산으로 예상 지급액",
+    badge: "근로장려금",
+  },
 ];
 
 export const metadata: Metadata = {

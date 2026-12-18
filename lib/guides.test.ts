@@ -121,6 +121,7 @@ describe("가이드 데이터", () => {
       "/calc/income-tax",
       "/calc/vat",
       "/calc/gift-tax",
+      "/calc/eitc",
     ]);
     const bad = guides
       .filter((g) => g.cta && !calcs.has(g.cta.href))

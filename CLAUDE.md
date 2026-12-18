@@ -7,7 +7,7 @@
 
 - Next.js 16.2.10 (App Router) + TypeScript + Tailwind CSS 4. DB·로그인·결제 없음, 전부 정적.
 - 개발 서버: 워크스페이스 `.claude/launch.json`의 `tax-note-dev` (포트 3700, preview_start 사용)
-- 빌드: `npm run build` / 테스트: `npm test` (vitest 56개)
+- 빌드: `npm run build` / 테스트: `npm test` (vitest 76개)
 - Node는 포터블: 명령 앞에 `$env:Path = "E:\클로드\tools\node;$env:Path"` 필요
 - 배포: `git push origin main` (Vercel 자동 배포)만 사용. 절차는 `DEPLOY.md`
 - 도메인: tax.lifebanjang.com (허브 lifebanjang-hub의 `lib/notes.ts`에 등록)
@@ -21,6 +21,7 @@
   - `lib/income-tax.ts` 종합소득세 (소득금액→과세표준→산출세액→결정세액+지방세, 기납부와 정산)
   - `lib/vat.ts` 부가가치세 (공급가액↔세액↔합계 3방향, 세율 10% 일반과세)
   - `lib/gift-tax.ts` 증여세 (증여액−관계별 공제→과세표준→세율 10~50%→신고세액공제 3%)
+  - `lib/eitc.ts` 근로장려금 (2026-12-17, `/calc/eitc`) — 조특법 제100조의3·5·7 산정식, 재산 2.4억 미만·1.7억 이상 50%, 기한 후 95%, 최소 지급 규칙. **2026-12-02 통과 개정(최대 180/310/360만, 2028년 5월 신청분부터)은 공포 원문 확인 전이라 넣지 않았다** — 확인되면 귀속연도별 표로
 - 가이드 글 **21편**: `lib/guides-1.ts`(연말정산·소득/세액공제·종합소득세 3편)·
   `guides-2.ts`(8편)·`guides-3/4/6~10.ts`·`guides-11.ts`(부가세·증여세 2편)·`guides-12.ts`(2026-10 신규 1 —
   `education-expense-credit`, 소득세법 제59조의4③ 2025.12.23 개정으로 **초등 1·2학년(또는 9세 미만) 예능학원·

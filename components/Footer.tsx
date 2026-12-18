@@ -7,6 +7,7 @@ const TOOL_LINKS = [
   { href: "/calc/income-tax", label: "종합소득세 계산기" },
   { href: "/calc/vat", label: "부가가치세 계산기" },
   { href: "/calc/gift-tax", label: "증여세 계산기" },
+  { href: "/calc/eitc", label: "근로장려금 계산기" },
   { href: "/guide", label: "세금 가이드" },
 ];
 

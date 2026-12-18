@@ -27,6 +27,7 @@ const LLMS_TXT = `# ${SITE_NAME}
 - [종합소득세](${SITE_URL}/calc/income-tax)
 - [부가가치세](${SITE_URL}/calc/vat)
 - [증여세 계산](${SITE_URL}/calc/gift-tax)
+- [근로장려금](${SITE_URL}/calc/eitc)
 
 ## 가이드 (${guides.length}편, 최근 갱신 순)
 ${GUIDE_LINES}

@@ -81,6 +81,26 @@ export const RELATED_TOOLS: Record<string, RelatedTool[]> = {
       href: "https://car.lifebanjang.com/calc/car-tax",
     },
   ],
+  "/calc/eitc": [
+    {
+      question: "근로장려금과 별개로 실업급여도 받을 수 있나요",
+      note: "퇴사노트",
+      tool: "실업급여 계산기",
+      href: "https://toesa.lifebanjang.com/calc/benefit",
+    },
+    {
+      question: "같은 소득이면 기초연금은 받을 수 있나요",
+      note: "연금노트",
+      tool: "기초연금 계산기",
+      href: "https://pension.lifebanjang.com/calc/basic",
+    },
+    {
+      question: "청년이라면 월세 지원도 함께 받을 수 있나요",
+      note: "청년정책노트",
+      tool: "청년 월세지원 계산기",
+      href: "https://youth.lifebanjang.com/calc/rent",
+    },
+  ],
   "/calc/gift-tax": [
     {
       question: "물려받는 것이면 상속세는 얼마인가요",
