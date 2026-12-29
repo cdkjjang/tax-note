@@ -23,10 +23,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: SITE_URL, lastModified: CONTENT_UPDATED, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE_URL}/calc/year-end`, lastModified: "2026-10-02", changeFrequency: "monthly", priority: 0.9 },
-    { url: `${SITE_URL}/calc/income-tax`, lastModified: CALC_UPDATED, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE_URL}/calc/income-tax`, lastModified: "2026-12-29", changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/calc/vat`, lastModified: CALC_UPDATED, changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/calc/gift-tax`, lastModified: "2026-10-02", changeFrequency: "monthly", priority: 0.9 },
-    { url: `${SITE_URL}/calc/eitc`, lastModified: "2026-12-17", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE_URL}/calc/eitc`, lastModified: "2026-12-29", changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/guide`, lastModified: CONTENT_UPDATED, changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/about`, lastModified: STATIC_UPDATED, changeFrequency: "yearly", priority: 0.3 },
     { url: `${SITE_URL}/editorial`, lastModified: STATIC_UPDATED, changeFrequency: "yearly", priority: 0.4 },
